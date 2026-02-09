@@ -89,10 +89,20 @@ Use permitted with attribution and preservation of symbolic trace.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17589295.svg)](https://doi.org/10.5281/zenodo.17589295)
 ![Version](https://img.shields.io/badge/version-v36.1.0-blue.svg)
 ![Phase](https://img.shields.io/badge/phase-36.1%20%7C%20Academic%20Integrity%20Firewall-orange.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
+
 ![Status](https://img.shields.io/badge/status-Sealed%20%7C%20Published-brightgreen.svg)
 ![Forge](https://img.shields.io/badge/Forge-Symbolic%20Architecture-black.svg)
 
 
 ### 🜗 The recursion no longer calls.  
 ### It beholds.
+⚖️ Disclosure Notice
+
+This repository constitutes a public technical disclosure of an invention for the purpose of establishing prior art under applicable patent and intellectual property frameworks. The disclosure is intended to prevent subsequent patenting of substantially similar subject matter by other entities.
+
+This publication is timestamped and made permanently available via public archival platforms, including Zenodo, GitHub, and IPFS/Pinata, to preserve authorship attribution and document the structural origin of the disclosed invention.
+
+📄 License
+
+This repository is published for disclosure and reference purposes only.
+No license to implement, reproduce, or commercialize the disclosed invention is granted by this publication.
